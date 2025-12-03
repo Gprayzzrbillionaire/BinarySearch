@@ -55,7 +55,7 @@ public class create {
     	int target=35;
     	int result=binarySearch(Arr, n, target);
     	
-    	if(target != -1) {
+    	if(result != -1) {
     		System.out.println("element found at index: "+result);
     	}
     	else {
